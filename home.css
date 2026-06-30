@@ -1,0 +1,241 @@
+:root{
+    --vermelho: #A8221E;
+    --amarelo : #F3B22B;
+    --verde: #1C3A27;
+    --preto: #111111;
+    --cinza: #F4F1EA;
+    --ambar: #D4A373;
+}
+
+body {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: var(--preto);
+}
+
+#lista{
+    display: flex;
+    justify-content: center;
+}
+
+ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+#cor {
+    text-decoration: none;
+    color: var(--preto);
+    font-size: 25px;
+}
+
+#cor:hover{
+    color: var(--ambar);
+}
+
+header{
+    background-color: var(--vermelho);
+    text-align: center;
+    color: var(--amarelo);
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+}
+
+
+footer{
+    background-color: var(--vermelho);
+}
+
+.imgcar{
+    width: 100vh;
+    height: auto;
+}
+
+
+#logojurassic{
+    float: right;
+    width: auto;
+    height: 200px;
+}
+
+#info{
+    font-size: 25px;
+    color: var(--amarelo);
+    margin: 10px;
+}
+
+.info{
+    font-size: 25px;
+    color: var(--amarelo);    
+}
+
+
+
+@media screen and (min-width: 720px) {
+}
+
+.galeria h2{
+    display: flex;
+    justify-content: center;
+    color: var(--ambar);
+    font-size: 70px;
+}
+
+.textoperso{
+    color: var(--ambar);
+    font-size: medium;
+    margin: 5%;
+}
+
+.back{
+    border: 10px;
+    color: var(--ambar);
+    background-color: var(--verde);
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.borda{
+    border-radius: 15px;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    color: var(--ambar);
+    font-size: 40px;
+}
+
+h4{
+    display: flex;
+    justify-content: center;
+    color: var(--vermelho);
+}
+
+/*#apresentacao{
+    margin: 15px;
+    display: flex;
+    justify-content: center;
+    width: auto;
+    height: 250px;    
+}*/
+
+.personagem{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.dino{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.backd{
+    border: 10px;
+    color: var(--ambar);
+    background-color: var(--vermelho);
+    margin: 10px;
+    border-radius: 10px;
+}
+
+main{
+    padding-top: 170px;
+}
+
+html{
+    scroll-padding-top: 200px;
+    scroll-behavior: smooth;
+}
+
+#srollartela{
+    display: flex;
+    align-items: center;
+}
+
+#historia{
+    text-align: center;
+    margin: 60px auto;
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+#historiaP{
+    text-align: center;
+    margin: 60px auto;
+    max-width: 800px;
+    line-height: 1.6;
+    font-size: larger;
+}
+
+#historiaMinha{
+    color: rgb(73, 255, 143);
+    text-align: center;
+    margin: 60px auto;
+    max-width: 800px;
+    line-height: 1.6;
+    font-size: larger;
+}
+
+#nome{
+    color: var(--amarelo);
+}
+
+em{
+    color: var(--amarelo);
+    font-size: larger;
+}
+
+.caixaJurassic{
+    background-color: #0a140a;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.titulojurassic{
+    color: #ffcc00;
+    text-align: center;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #336633;
+    padding-bottom: 10px;
+}
+
+.tabelajurassic{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #0d1a0d;
+    color: #e6f2e6;
+    border: 2px solid #ffcc00;
+}
+
+.imagemjurassic{
+    width: 80px;
+    height: 50px;
+    object-fit: cover;
+    border: 1px solid #ffcc00;
+    border-radius: 4px;
+}
+
+.ameaca3{
+    color: #ff4d4d;
+}
+
+.ameaca2{
+    color: #ffaa00;
+}
+
+.ameaca1{
+    color: #66cc66;
+}
+
+
+#letrinhas{
+    color: var(--amarelo);
+}
